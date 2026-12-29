@@ -12,7 +12,6 @@
 
 <!-- ==================== TOP BADGES ==================== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ayushd-07&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/ayush-donga/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
